@@ -10,7 +10,7 @@
   "skills": ["Full-Stack TypeScript", "Geospatial SQL (PostGIS)", "Interactive Mapping", "Auth & RBAC", "Serverless PostgreSQL"],
   "techStack": ["Next.js 15", "React 19", "PostgreSQL + PostGIS", "Prisma 7 (Neon)", "Mapbox GL JS", "Tailwind CSS v4"],
   "problem": "Renters searching for PGs, flats, and shared accommodations face fragmented listings without accurate map-bounds filtering or direct owner-vs-broker transparency.",
-  "outcome": "Engineered a full-stack geospatial rental platform with Next.js App Router, PostGIS spatial indexing (GIST), and Mapbox GL JS. Supports radius and bounding-box property queries, role-based lender/renter workflows, and a multi-step listing wizard.",
+  "outcome": "Engineered a full-stack geospatial rental platform with Next.js App Router, PostGIS spatial indexing (GIST),.",
   "impactMetric": "PostGIS GIST radius & bbox spatial queries",
   "roleFit": "Full-Stack Engineer",
   "architectureFlow": ["Mapbox GL Client", "Next.js App Router API", "Prisma + Neon Adapter", "PostgreSQL + PostGIS"],
