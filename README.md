@@ -5,7 +5,7 @@
   "subtitle": "Geospatial Rental & PG Discovery Platform",
   "timeframe": "November 2026",
   "span": "1x1",
-  "previewType": "image",
+  "previewType": "iframe",
   "liveUrl": "https://rents-app-main.vercel.app/",
   "skills": ["Full-Stack TypeScript", "Geospatial SQL (PostGIS)", "Interactive Mapping", "Auth & RBAC", "Serverless PostgreSQL"],
   "techStack": ["Next.js 15", "React 19", "PostgreSQL + PostGIS", "Prisma 7 (Neon)", "Mapbox GL JS", "Tailwind CSS v4"],
